@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+networkx
+requests
+scikit-learn
+umap-learn
+leidenalg
+python-igraph
+altair
+tqdm
+python-dotenv
+typer
